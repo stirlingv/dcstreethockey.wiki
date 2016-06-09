@@ -1,6 +1,7 @@
 Welcome to the dcstreethockey wiki!
 
-Requirements: 
+Requirements:
+ 
 1) Player profiles with lifetime (as much as we have once Kev completes that) stats
 
 2) Previous D1, D2 and Draft League Champs listed by year/season somewhere.  Possibly team # of Cup(s) list for D1/D2
