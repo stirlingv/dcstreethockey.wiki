@@ -9,7 +9,7 @@
 3) Link to Barcroft schedule and standings tho we do have something on there currently. I may just need to market that more
 
 4) My DCSH email address instead of my gmail one in case it gets spammed with being on there or just a list to email with no
-email listed but it sends.
+email listed but it sends. wayne.barrett@dcstreethockey.com 
 
 5) Link for league rules which is on there currently tho may not be updated
 
