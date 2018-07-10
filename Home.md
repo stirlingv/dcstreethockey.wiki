@@ -30,7 +30,7 @@ for blue collar guys, IT help, etc. We really should use our own people if at al
 
 Some wanted to be able to pay on site but I really don't want that for the most part as it will make SUN collecting even worse. 
 
-##Don't currently like on current site:
+## Don't currently like on current site:
 
 1)  G sub stat in goalie stats areas. Get rid of it altogether if possible as it clogs up the stats for teams and usually is the leaders
 
