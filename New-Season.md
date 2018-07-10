@@ -1,6 +1,7 @@
 # Steps to use existing roster for new season
-1. Navigate to Team page. Home-> Leagues->Teams->[team_name][[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/update_season.png|alt=step_one]]
-1. Update Season [[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/updateseason2.png|alt=step_two]]
+1. Navigate to Team page. Home-> Leagues->Teams->[team_name][[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/update_season.png|alt=step_one]] 
+1. Update Season 
+[[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/updateseason2.png|alt=step_two]]
 1. Update Season under Team_Stats [[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/updateseason3.png|alt=step_three]]
 1. Set Win, Loss, Tie, Goals For, Goals Against to 0 [[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/updateseason4.png|alt=step_four]]
 1. Remove players from previous roster that won't be playing in the new season [[https://github.com/stirlingv/dcstreethockey/blob/master/wiki_images/updateseason5.png|alt=step_five]]
