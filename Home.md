@@ -1,6 +1,6 @@
-####Welcome to the dcstreethockey wiki!
+# Welcome to the dcstreethockey wiki!
 
-##Requirements:
+## Requirements:
  
 1) Player profiles with lifetime (as much as we have once Kev completes that) stats
 
