@@ -1,10 +1,10 @@
 ### Total Year Stats
 ```sql
 SELECT leagues_season.year, leagues_season.season_type, leagues_division.division, leagues_team.team_name, leagues_player.first_name, leagues_player.last_name,  
-SUM(leagues_stat.goals) as totalgoals, 
-SUM(leagues_stat.assists) as totalassists,
-SUM(leagues_stat.goals_against) as totalgoalsagainst,
-SUM(leagues_stat.empty_net) as totalemptynet
+SUM(leagues_stat.goals) AS totalgoals, 
+SUM(leagues_stat.assists) AS totalassists,
+SUM(leagues_stat.goals_against) AS totalgoalsagainst,
+SUM(leagues_stat.empty_net) AS totalemptynet
 FROM leagues_team, leagues_season, leagues_stat, leagues_player, leagues_division 
 WHERE leagues_team.division_id=leagues_division.id AND 
 leagues_stat.player_id=leagues_player.id AND 
