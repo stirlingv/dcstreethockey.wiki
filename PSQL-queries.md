@@ -12,4 +12,4 @@ leagues_stat.team_id=leagues_team.id AND
 leagues_team.season_id=leagues_season.id AND 
 leagues_season.year=2019
 GROUP BY leagues_division.division, leagues_team.team_name, leagues_player.first_name, leagues_player.last_name, leagues_stat.player_id, leagues_team.season_id, leagues_season.year, leagues_season.season_type
-ORDER BY leagues_player.last_name, leagues_player.first_name;```
+ORDER BY leagues_player.last_name, leagues_player.first_name;
